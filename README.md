@@ -1,8 +1,10 @@
 <div align="center">
   
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=🛡️%20350%2B%20Ultimate%20Cybersecurity%20Resources%20Hub&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=The%20Most%20Comprehensive%20Cybersecurity%20Learning%20Repository%20on%20GitHub&descSize=16&descAlignY=55" width="100%"/>
+<a name="top"></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=%F0%9F%9B%A1%EF%B8%8F+Ultimate+Cybersecurity+Resources+Hub;350%2B+Curated+Resources+for+Every+Level;Learn+%7C+Practice+%7C+Dominate+%7C+Defend;From+Zero+to+Elite+%E2%80%94+No+Paywalls" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:1a0033,100:4b0082&height=250&section=header&text=ULTIMATE%20RESOURCES%20HUB&fontSize=44&fontColor=ffffff&animation=scaleIn&fontAlignY=36&desc=by%20MIHx01%20%E2%80%94%20350%2B%20Curated%20Cybersecurity%20Resources%20%E2%80%A2%20Zero%20Paywalls&descSize=15&descAlignY=58" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=A020F0&center=true&vCenter=true&width=900&lines=350%2B+Curated+Resources.+One+Map.;Learn+%7C+Practice+%7C+Dominate+%7C+Defend;From+Zero+to+Elite+%E2%80%94+No+Paywalls;Fly+high.+Hack+ethical.+%F0%9F%A6%85" alt="Typing SVG" />
 
 <br>
 
@@ -31,9 +33,9 @@
 
 ---
 
-> **"Security is not a product, but a process." — Bruce Schneier**
+> ### 🦅 *"Most people bookmark 400 tabs and learn nothing. I built you one map instead."* — **MIHx01**
 
-> **"Knowledge is the most powerful weapon in cybersecurity."**
+> **"Security is not a product, but a process."** — Bruce Schneier
 
 ---
 
@@ -101,6 +103,28 @@ This repository is the resource I wish I had when I started. It's for:
 
 ---
 
+## 🔗 The PenTrix Universe
+
+> 🦅 *"One repo is a tool. A universe of them is a career."* — **MIHx01**
+
+This Hub is the **front door**. Once you've picked your resources here, these companions take you deeper:
+
+| Repo | What it is |
+| --- | --- |
+| 🌐 **Ultimate-Cybersecurity-Resources-Hub** | *You are here* — the mega directory of 350+ curated resources |
+| 📖 [**pentrix-codex**](https://github.com/mizazhaider-ceh/pentrix-codex) | The deep library: every skill broken down Skill → Sub-skills → Resources, Ways & Tips |
+| 🎓 [**pentrix-academy**](https://github.com/mizazhaider-ceh/pentrix-academy) | The 37-track curriculum — the structured *syllabus* to this *library* |
+| 📚 [**Security-Books**](https://github.com/mizazhaider-ceh/Security-Books) | 160+ free downloadable security books & PDFs |
+| 🛠️ [**pentrix-arsenal**](https://github.com/mizazhaider-ceh/pentrix-arsenal) | All-in-one bug bounty automation framework |
+
+<div align="center">
+
+**Hub → pick resources · Academy → follow the path · Codex → master the skill · Arsenal → automate the hunt**
+
+</div>
+
+---
+
 ## 📋 Table of Contents
 
 <div align="center">
@@ -124,6 +148,42 @@ This repository is the resource I wish I had when I started. It's for:
 | 15 | [🔧 Distros & VMs for Practice](#-distros--vms-for-practice) | 30 | [🏛️ Frameworks & Compliance](#-frameworks--compliance) |
 
 </div>
+
+---
+
+## 🗺️ The Hub At A Glance
+
+```mermaid
+mindmap
+  root((RESOURCES HUB))
+    Learn
+      Roadmaps
+      Platforms
+      Free Courses
+      Books & PDFs
+    Practice
+      CTFs
+      Virtual Labs
+      Vulnerable Apps
+      Distros & VMs
+    Offense
+      Red Team
+      Web & Mobile
+      OSINT
+      Cloud
+    Defense
+      Blue Team
+      Threat Intel
+      DFIR
+      Frameworks
+    Grow
+      Certifications
+      Communities
+      News & Podcasts
+      Programming
+```
+
+> 🦅 *"The map looks huge because the field is. You don't eat it all at once — you pick one branch."* — **MIHx01**
 
 ---
 
@@ -178,6 +238,8 @@ This repository is the resource I wish I had when I started. It's for:
 ## 🏆 CTF & Practice Platforms
 
 > 🚩 **Capture The Flag is the fastest way to level up. Compete. Fail. Learn. Repeat.**
+>
+> 🦅 *"CTFs are the gym. You don't get strong watching other people lift."* — **MIHx01**
 
 | # | Platform | Category | Level |
 |:---:|----------|----------|:-----:|
@@ -375,6 +437,8 @@ This repository is the resource I wish I had when I started. It's for:
 ## 🏅 Certifications Roadmap
 
 > 🎖️ **Certifications validate your skills. Pick based on your career path.**
+>
+> 🦅 *"A cert opens the door. The skills behind it keep you in the room."* — **MIHx01**
 
 ### 🟢 Entry Level — Start Here
 | # | Cert | Body | Focus |
@@ -537,6 +601,8 @@ This repository is the resource I wish I had when I started. It's for:
 ## 🔴 Red Team & Offensive Security
 
 > ⚔️ **Think like the adversary. Attack to protect.**
+>
+> 🦅 *"You can't defend a door you've never tried to kick in."* — **MIHx01**
 
 | # | Resource | Type |
 |:---:|----------|------|
@@ -557,6 +623,8 @@ This repository is the resource I wish I had when I started. It's for:
 ## 🔵 Blue Team & Defensive Security
 
 > 🛡️ **Defend, detect, and respond to cyber threats.**
+>
+> 🦅 *"Red teams get the highlight reel. Blue teams get the paycheck — and ten times the job openings."* — **MIHx01**
 
 | # | Resource | Type |
 |:---:|----------|------|
@@ -593,6 +661,8 @@ This repository is the resource I wish I had when I started. It's for:
 ## 🌐 Web Application Security
 
 > 🕸️ **The web is the #1 attack surface. Master it.**
+>
+> 🦅 *"The web pays the bills. Learn it first, learn it deepest."* — **MIHx01**
 
 | # | Resource | Description |
 |:---:|----------|-------------|
@@ -984,6 +1054,8 @@ This repository is licensed under the **MIT License** — feel free to use, shar
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:4b0082,50:1a0033,100:000000&height=120&section=footer&text=Fly%20High.%20Hack%20Ethical.&fontSize=22&fontColor=ffffff&fontAlignY=68" width="100%"/>
+
+<a href="#top">⬆️ Back to top</a>
 
 </div>
